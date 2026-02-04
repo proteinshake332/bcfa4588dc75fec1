@@ -1,0 +1,491 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:03.40,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:00:13.57,0:00:16.04,Default,,0,0,0,,Ugh! Hold on, hold on.
+Dialogue: 0,0:00:16.03,0:00:17.93,Default,,0,0,0,,Ugh, my guitar's out of tune.
+Dialogue: 0,0:00:17.93,0:00:21.23,Default,,0,0,0,,Trust me, Van Halen,\Nit's not the guitar.
+Dialogue: 0,0:00:22.53,0:00:24.20,Default,,0,0,0,,Hey, at least I can\Nkeep the beat.
+Dialogue: 0,0:00:24.20,0:00:26.67,Default,,0,0,0,,There's dead people who can keep\Ntime better than you.
+Dialogue: 0,0:00:26.67,0:00:29.44,Default,,0,0,0,,Yeah? Well, Ray Ray doesn't even\Nknow what song we're practicing.
+Dialogue: 0,0:00:29.43,0:00:33.26,Default,,0,0,0,,Dude, I go where\Nthe music takes me.
+Dialogue: 0,0:00:33.27,0:00:36.04,Default,,0,0,0,,Come on, try-outs for\Nthe talent show are tomorrow.
+Dialogue: 0,0:00:36.03,0:00:38.86,Default,,0,0,0,,Can we please try\Nand get through one song?
+Dialogue: 0,0:00:40.90,0:00:44.07,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:00:46.00,0:00:47.57,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:00:50.37,0:00:51.74,Default,,0,0,0,,thud
+Dialogue: 0,0:00:51.73,0:00:53.23,Default,,0,0,0,,Huh, take five.
+Dialogue: 0,0:00:53.23,0:00:55.13,Default,,0,0,0,,Good, 'cause my guitar\Nis all out of tune.
+Dialogue: 0,0:00:55.13,0:00:56.76,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:00:56.77,0:00:59.30,Default,,0,0,0,,Yeah, good one dude.
+Dialogue: 0,0:01:01.10,0:01:03.27,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:01:07.37,0:01:08.57,Default,,0,0,0,,Ah!
+Dialogue: 0,0:01:08.57,0:01:10.07,Default,,0,0,0,,crash
+Dialogue: 0,0:01:12.30,0:01:13.43,Default,,0,0,0,,Leonard?
+Dialogue: 0,0:01:13.43,0:01:16.26,Default,,0,0,0,,Hiya, June. Hey, I've been\Npracticing my stuff.
+Dialogue: 0,0:01:16.27,0:01:18.34,Default,,0,0,0,,Leonard, you can't\Njoin the band.
+Dialogue: 0,0:01:18.33,0:01:20.73,Default,,0,0,0,,Oh, you already got a oboe?
+Dialogue: 0,0:01:20.73,0:01:22.36,Default,,0,0,0,,No, you can't join
+Dialogue: 0,0:01:22.37,0:01:24.54,Default,,0,0,0,,'cause you're a monster,\Nand it's a human band.
+Dialogue: 0,0:01:24.53,0:01:27.03,Default,,0,0,0,,'Now, uh, get back in\Ngoblin territory.'
+Dialogue: 0,0:01:27.03,0:01:29.46,Default,,0,0,0,,But I've got the music in me.
+Dialogue: 0,0:01:29.47,0:01:30.80,Default,,0,0,0,,[oboe music]
+Dialogue: 0,0:01:30.80,0:01:32.43,Default,,0,0,0,,Goodbye, Leonard.
+Dialogue: 0,0:01:32.43,0:01:34.93,Default,,0,0,0,,You don't like oboe,\NI can play the triangle.
+Dialogue: 0,0:01:34.93,0:01:37.13,Default,,0,0,0,,Or spoons. You like the spoons?
+Dialogue: 0,0:01:37.13,0:01:38.43,Default,,0,0,0,,[tinkling]
+Dialogue: 0,0:01:38.43,0:01:41.13,Default,,0,0,0,,♪ Oh-oh-oh ♪♪
+Dialogue: 0,0:01:41.13,0:01:43.96,Default,,0,0,0,,♪ In a world full of monsters\Nand demons ♪
+Dialogue: 0,0:01:43.97,0:01:46.34,Default,,0,0,0,,♪ June is the only one\Nwho sees them ♪
+Dialogue: 0,0:01:46.33,0:01:49.10,Default,,0,0,0,,♪ When evil beasts start their\Nplotting and schemin' ♪
+Dialogue: 0,0:01:49.10,0:01:51.47,Default,,0,0,0,,♪ She kicks butt\Nand sends them home screamin' ♪
+Dialogue: 0,0:01:51.47,0:01:53.87,Default,,0,0,0,,♪ Sends them home screamin' ♪
+Dialogue: 0,0:01:53.87,0:01:58.40,Default,,0,0,0,,♪ Oh go go go go go go ♪
+Dialogue: 0,0:01:58.40,0:02:00.10,Default,,0,0,0,,♪ You can't stop the girl ♪
+Dialogue: 0,0:02:00.10,0:02:03.80,Default,,0,0,0,,♪ Go go go go go go ♪
+Dialogue: 0,0:02:03.80,0:02:05.43,Default,,0,0,0,,♪ You can't stop the girl ♪
+Dialogue: 0,0:02:05.43,0:02:08.16,Default,,0,0,0,,♪ When crazy creatures come\NJune has to stop them ♪
+Dialogue: 0,0:02:08.17,0:02:10.70,Default,,0,0,0,,♪ But she'd be happy if it\Nwasn't her problem ♪
+Dialogue: 0,0:02:10.70,0:02:13.17,Default,,0,0,0,,♪ And she's the one\Nwho has to resolve them ♪
+Dialogue: 0,0:02:13.17,0:02:16.60,Default,,0,0,0,,♪ Has to resolve them ♪
+Dialogue: 0,0:02:16.60,0:02:20.10,Default,,0,0,0,,♪ Go go go go ♪
+Dialogue: 0,0:02:20.10,0:02:22.73,Default,,0,0,0,,♪ You can't stop the girl ♪♪
+Dialogue: 0,0:02:25.17,0:02:28.34,Default,,0,0,0,,[indistinct singing]
+Dialogue: 0,0:02:29.00,0:02:31.03,Default,,0,0,0,,♪ I close my eyes ♪
+Dialogue: 0,0:02:31.03,0:02:33.83,Default,,0,0,0,,♪ So I can be with you ♪
+Dialogue: 0,0:02:33.83,0:02:36.16,Default,,0,0,0,,♪ Oh baby be strong for me-- ♪♪
+Dialogue: 0,0:02:36.17,0:02:38.10,Default,,0,0,0,,- Next!\N- Hey, hey, I, uh..
+Dialogue: 0,0:02:38.10,0:02:40.40,Default,,0,0,0,,Just flew in from Chicago\Nand are my arms tired.
+Dialogue: 0,0:02:40.40,0:02:41.87,Default,,0,0,0,,What am I saying Chicago?
+Dialogue: 0,0:02:41.87,0:02:44.37,Default,,0,0,0,,I mean Milwaukee, now\Nthere's a town..
+Dialogue: 0,0:02:44.37,0:02:46.17,Default,,0,0,0,,Can I start over? I lost\Nthe main place.
+Dialogue: 0,0:02:46.17,0:02:47.84,Default,,0,0,0,,(Roskins)\N'Next!'
+Dialogue: 0,0:02:47.83,0:02:49.50,Default,,0,0,0,,Hup, hup, hup.
+Dialogue: 0,0:02:51.03,0:02:53.13,Default,,0,0,0,,- Ow!\N- 'Next.'
+Dialogue: 0,0:02:53.13,0:02:56.86,Default,,0,0,0,,Hey, Mr. McFini,\NI heard you shot an elephant
+Dialogue: 0,0:02:56.87,0:02:58.87,Default,,0,0,0,,in your pajamas this morning.
+Dialogue: 0,0:02:58.87,0:03:01.07,Default,,0,0,0,,[babbling]
+Dialogue: 0,0:03:01.87,0:03:02.94,Default,,0,0,0,,thud
+Dialogue: 0,0:03:02.93,0:03:05.20,Default,,0,0,0,,How he got in to my pajamas..
+Dialogue: 0,0:03:05.20,0:03:06.90,Default,,0,0,0,,[chuckles]\N...I'll never know.
+Dialogue: 0,0:03:06.90,0:03:08.67,Default,,0,0,0,,(Roskins)\N'Next.'
+Dialogue: 0,0:03:08.67,0:03:11.67,Default,,0,0,0,,[farting]
+Dialogue: 0,0:03:16.10,0:03:20.10,Default,,0,0,0,,Dude, Roger is a musical genius.
+Dialogue: 0,0:03:20.10,0:03:23.67,Default,,0,0,0,,Yeah, but, look at Mr. Roskins,\Nhe hates everything.
+Dialogue: 0,0:03:23.67,0:03:26.90,Default,,0,0,0,,Oh, what do you care\Nwhat some old geezer thinks?
+Dialogue: 0,0:03:26.90,0:03:29.40,Default,,0,0,0,,- Uh, he's the judge.\N- So?
+Dialogue: 0,0:03:29.40,0:03:31.50,Default,,0,0,0,,He decides which acts\Nget in the show.
+Dialogue: 0,0:03:31.50,0:03:32.53,Default,,0,0,0,,So?
+Dialogue: 0,0:03:32.53,0:03:35.03,Default,,0,0,0,,If he doesn't like us,\Nwe don't get in.
+Dialogue: 0,0:03:35.03,0:03:36.93,Default,,0,0,0,,In what?
+Dialogue: 0,0:03:36.93,0:03:38.86,Default,,0,0,0,,I cannot believe we're related.
+Dialogue: 0,0:03:38.87,0:03:40.40,Default,,0,0,0,,[farting]
+Dialogue: 0,0:03:40.40,0:03:42.80,Default,,0,0,0,,Oh! Pit pull.
+Dialogue: 0,0:03:42.80,0:03:44.93,Default,,0,0,0,,Oh, work it out, Roge baby.
+Dialogue: 0,0:03:44.93,0:03:46.33,Default,,0,0,0,,Work it out.
+Dialogue: 0,0:03:46.33,0:03:47.46,Default,,0,0,0,,[yawning]
+Dialogue: 0,0:03:47.47,0:03:49.47,Default,,0,0,0,,Could you work it out of stage?
+Dialogue: 0,0:03:49.47,0:03:52.37,Default,,0,0,0,,- You got it. Uh..\N- 'Next.'
+Dialogue: 0,0:03:52.37,0:03:53.67,Default,,0,0,0,,Hi, um..
+Dialogue: 0,0:03:53.67,0:03:55.90,Default,,0,0,0,,Our first song is a cover of--
+Dialogue: 0,0:03:55.90,0:03:57.60,Default,,0,0,0,,[yawns]\NSounds great.
+Dialogue: 0,0:03:57.60,0:03:59.17,Default,,0,0,0,,See you at the show.
+Dialogue: 0,0:03:59.17,0:04:01.00,Default,,0,0,0,,Don't you want us to play it?
+Dialogue: 0,0:04:01.00,0:04:02.23,Default,,0,0,0,,No, no, no, it's fine.
+Dialogue: 0,0:04:02.23,0:04:04.26,Default,,0,0,0,,Mr. Peppers and I\Nneed to lie down.
+Dialogue: 0,0:04:04.27,0:04:08.17,Default,,0,0,0,,Don't we, Mr. Peppers?\NOh, yes, we do. We do.
+Dialogue: 0,0:04:08.17,0:04:10.84,Default,,0,0,0,,Ten minute break people!
+Dialogue: 0,0:04:10.83,0:04:13.00,Default,,0,0,0,,We rule!
+Dialogue: 0,0:04:13.00,0:04:16.03,Default,,0,0,0,,- Huh, that was weird.\N- No, it's not.
+Dialogue: 0,0:04:16.03,0:04:19.13,Default,,0,0,0,,- We got in off our reputation.\N- 'Reputation?'
+Dialogue: 0,0:04:19.13,0:04:21.46,Default,,0,0,0,,Mom and dad are the only one\Nwho've heard us play
+Dialogue: 0,0:04:21.47,0:04:23.27,Default,,0,0,0,,and they made us sound proof\Nthe basement.
+Dialogue: 0,0:04:23.27,0:04:25.27,Default,,0,0,0,,- We stink.\N- You stink.
+Dialogue: 0,0:04:25.27,0:04:27.34,Default,,0,0,0,,I carry both of your\Nno-talent butts.
+Dialogue: 0,0:04:27.33,0:04:32.06,Default,,0,0,0,,You play bass, Dennis, it's a\Nmiracle anyone even notices you.
+Dialogue: 0,0:04:32.07,0:04:34.57,Default,,0,0,0,,'This is gonna be the best\Nsleep over ever.'
+Dialogue: 0,0:04:34.57,0:04:36.67,Default,,0,0,0,,We're gonna stay up all night,\Nplay board games
+Dialogue: 0,0:04:36.67,0:04:40.00,Default,,0,0,0,,and make sundaes, and ask\Nquestions of the all powerful
+Dialogue: 0,0:04:40.00,0:04:42.20,Default,,0,0,0,,all knowing plastic ball\Nof knowledge.
+Dialogue: 0,0:04:42.20,0:04:44.03,Default,,0,0,0,,It sounds like Mr. T.
+Dialogue: 0,0:04:44.03,0:04:46.86,Default,,0,0,0,,Oh, ask again later, fool!
+Dialogue: 0,0:04:46.87,0:04:49.20,Default,,0,0,0,,Or we could have\Nthe same level of fun
+Dialogue: 0,0:04:49.20,0:04:50.87,Default,,0,0,0,,setting our hair on fire.
+Dialogue: 0,0:04:50.87,0:04:52.94,Default,,0,0,0,,Oh, we should totally do hair.
+Dialogue: 0,0:04:52.93,0:04:54.73,Default,,0,0,0,,I can help.
+Dialogue: 0,0:04:54.73,0:04:56.46,Default,,0,0,0,,[Roger screaming]
+Dialogue: 0,0:04:56.47,0:04:57.54,Default,,0,0,0,,crash
+Dialogue: 0,0:04:57.53,0:04:58.30,Default,,0,0,0,,[dog barking]
+Dialogue: 0,0:04:58.30,0:05:00.03,Default,,0,0,0,,(Roger)\N'I'm okay!'
+Dialogue: 0,0:05:00.03,0:05:02.43,Default,,0,0,0,,Ophelia, why don't you\Njust let Roger in?
+Dialogue: 0,0:05:02.43,0:05:05.43,Default,,0,0,0,,Because it's a sleep over,\Nnot a dork-over.
+Dialogue: 0,0:05:05.43,0:05:09.00,Default,,0,0,0,,[yawns]\NJune, I'm too tired\Nto play a game.
+Dialogue: 0,0:05:09.00,0:05:10.67,Default,,0,0,0,,Uh, okay.
+Dialogue: 0,0:05:10.67,0:05:12.87,Default,,0,0,0,,Well, I also brought\N``The Beast of Summer Camp
+Dialogue: 0,0:05:12.87,0:05:14.07,Default,,0,0,0,,Dance Party`` part seven.
+Dialogue: 0,0:05:14.07,0:05:16.17,Default,,0,0,0,,``They thought\Nthey'd dance all summer
+Dialogue: 0,0:05:16.17,0:05:19.34,Default,,0,0,0,,but the beast returned\Nfor the seventh time.``
+Dialogue: 0,0:05:19.33,0:05:22.63,Default,,0,0,0,,You know, you think they'd learn\Nfrom the other six times.
+Dialogue: 0,0:05:22.63,0:05:23.60,Default,,0,0,0,,Guys?
+Dialogue: 0,0:05:23.60,0:05:25.53,Default,,0,0,0,,'Guys, you can't\Ngo to sleep now.'
+Dialogue: 0,0:05:25.53,0:05:28.83,Default,,0,0,0,,The whole point of a sleepover\Nis not sleeping.
+Dialogue: 0,0:05:28.83,0:05:30.80,Default,,0,0,0,,Guys!
+Dialogue: 0,0:05:30.80,0:05:32.10,Default,,0,0,0,,[snoring]
+Dialogue: 0,0:05:32.10,0:05:35.47,Default,,0,0,0,,Huh, I told you, fool,\Nask again later, huh!
+Dialogue: 0,0:05:36.37,0:05:37.74,Default,,0,0,0,,I'm home.
+Dialogue: 0,0:05:37.73,0:05:39.83,Default,,0,0,0,,And extremely well rested.
+Dialogue: 0,0:05:39.83,0:05:41.33,Default,,0,0,0,,Ray Ray?
+Dialogue: 0,0:05:43.37,0:05:45.54,Default,,0,0,0,,- Ray Ray, get up.\N- Huh?
+Dialogue: 0,0:05:45.53,0:05:49.13,Default,,0,0,0,,Huh, huh? Wha.. I wasn't\Ndrinkin' out of the toilet.
+Dialogue: 0,0:05:49.13,0:05:52.20,Default,,0,0,0,,Ray Ray, it's 9:30,\Ncartoons are on.
+Dialogue: 0,0:05:52.20,0:05:55.47,Default,,0,0,0,,That, that is what\Nyou woke us up for?
+Dialogue: 0,0:05:55.47,0:05:58.60,Default,,0,0,0,,Thanks, June. I'd rather sleep.
+Dialogue: 0,0:05:58.60,0:05:59.83,Default,,0,0,0,,[snoring]
+Dialogue: 0,0:05:59.83,0:06:03.83,Default,,0,0,0,,But, you always watch\NSaturday morning cartoons.
+Dialogue: 0,0:06:03.83,0:06:05.56,Default,,0,0,0,,Something is seriously wrong.
+Dialogue: 0,0:06:05.57,0:06:09.24,Default,,0,0,0,,Have you ever the expression,\N``Let sleeping dogs lie?``
+Dialogue: 0,0:06:09.23,0:06:12.86,Default,,0,0,0,,Aye, there's a bit of wisdom\Nin it I'd like to share.
+Dialogue: 0,0:06:12.87,0:06:16.17,Default,,0,0,0,,Which is, when you see\Na sleeping dog
+Dialogue: 0,0:06:16.17,0:06:18.27,Default,,0,0,0,,you\N{\i1}let it lie!{\i0}
+Dialogue: 0,0:06:20.20,0:06:22.80,Default,,0,0,0,,- Hello.\N- Hi, Ah-Mah, it's me.
+Dialogue: 0,0:06:22.80,0:06:24.87,Default,,0,0,0,,June, hold on.
+Dialogue: 0,0:06:24.87,0:06:27.07,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:06:29.10,0:06:32.23,Default,,0,0,0,,- Huh!\N- Wh-where are you?
+Dialogue: 0,0:06:32.23,0:06:34.50,Default,,0,0,0,,I'm with my ``Monsters\NWithout Partners`` group.
+Dialogue: 0,0:06:34.50,0:06:38.03,Default,,0,0,0,,We're doing extreme sports\Nand, you know, bonding.
+Dialogue: 0,0:06:38.03,0:06:41.00,Default,,0,0,0,,Stop acting like such a girl\Nand climb that mountain!
+Dialogue: 0,0:06:41.00,0:06:42.87,Default,,0,0,0,,Ah-Mah, everyone in town\Nis exhausted.
+Dialogue: 0,0:06:42.87,0:06:44.64,Default,,0,0,0,,They keep falling asleep.
+Dialogue: 0,0:06:44.63,0:06:48.90,Default,,0,0,0,,Hmm, I suggest investigating\Nthe Dream Realm.
+Dialogue: 0,0:06:48.90,0:06:50.27,Default,,0,0,0,,(June)\N'Dream realm, right.'
+Dialogue: 0,0:06:50.27,0:06:52.10,Default,,0,0,0,,That, uh, how many exits
+Dialogue: 0,0:06:52.10,0:06:53.30,Default,,0,0,0,,off the underworld interstate?
+Dialogue: 0,0:06:53.30,0:06:54.83,Default,,0,0,0,,[Ah-Mah laughs]\NNo.
+Dialogue: 0,0:06:54.83,0:06:57.66,Default,,0,0,0,,You know that ugly necklace\NI gave you for your birthday?
+Dialogue: 0,0:06:57.67,0:06:58.97,Default,,0,0,0,,It doubles as a portal.
+Dialogue: 0,0:06:58.97,0:07:00.87,Default,,0,0,0,,Put it on after\Neveryone's asleep.
+Dialogue: 0,0:07:00.87,0:07:02.54,Default,,0,0,0,,(Juniper)\N'Okay, thanks, Ah-Mah.'
+Dialogue: 0,0:07:02.53,0:07:04.06,Default,,0,0,0,,[squeaking]
+Dialogue: 0,0:07:05.97,0:07:07.14,Default,,0,0,0,,What?
+Dialogue: 0,0:07:07.13,0:07:09.36,Default,,0,0,0,,Spit her out, Julien.
+Dialogue: 0,0:07:09.37,0:07:10.70,Default,,0,0,0,,splat
+Dialogue: 0,0:07:10.70,0:07:12.07,Default,,0,0,0,,Ew!
+Dialogue: 0,0:07:12.07,0:07:13.70,Default,,0,0,0,,Not cool.
+Dialogue: 0,0:07:13.70,0:07:14.80,Default,,0,0,0,,ptui
+Dialogue: 0,0:07:16.53,0:07:18.96,Default,,0,0,0,,[yawns]\NHow was school, honey?
+Dialogue: 0,0:07:18.97,0:07:20.84,Default,,0,0,0,,Well, mom, it's Saturday.
+Dialogue: 0,0:07:20.83,0:07:22.80,Default,,0,0,0,,[yawns]
+Dialogue: 0,0:07:22.80,0:07:24.83,Default,,0,0,0,,Meat's a little rare, dear.
+Dialogue: 0,0:07:25.83,0:07:27.86,Default,,0,0,0,,Right, I guess\NI forgot to cook it.
+Dialogue: 0,0:07:27.87,0:07:29.34,Default,,0,0,0,,Let me just..
+Dialogue: 0,0:07:29.33,0:07:31.76,Default,,0,0,0,,[snoring]
+Dialogue: 0,0:07:31.77,0:07:33.70,Default,,0,0,0,,thud
+Dialogue: 0,0:07:33.70,0:07:35.03,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:07:35.03,0:07:36.56,Default,,0,0,0,,thud
+Dialogue: 0,0:07:36.57,0:07:39.64,Default,,0,0,0,,Boys, stop playing\Nwith your food.
+Dialogue: 0,0:07:41.17,0:07:43.04,Default,,0,0,0,,I'm just gonna..
+Dialogue: 0,0:07:43.03,0:07:45.36,Default,,0,0,0,,Yeah, you don't care.
+Dialogue: 0,0:07:46.10,0:07:48.00,Default,,0,0,0,,'Ew, yuck.'
+Dialogue: 0,0:07:48.00,0:07:50.67,Default,,0,0,0,,Somewhere there's a car\Nmissing a hood ornament.
+Dialogue: 0,0:07:51.63,0:07:54.60,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:08:00.90,0:08:03.87,Default,,0,0,0,,Now this, I got to see it.
+Dialogue: 0,0:08:07.10,0:08:08.50,Default,,0,0,0,,What thinkest thou, duchess
+Dialogue: 0,0:08:08.50,0:08:10.20,Default,,0,0,0,,of the king's wicked\Ntemperament?
+Dialogue: 0,0:08:10.20,0:08:12.07,Default,,0,0,0,,I thinkest he can have\Nwhatever temperament
+Dialogue: 0,0:08:12.07,0:08:14.47,Default,,0,0,0,,he doth desire,\Nfor he's the smartest, most just
+Dialogue: 0,0:08:14.47,0:08:16.50,Default,,0,0,0,,most loyalist fashion-conscious.
+Dialogue: 0,0:08:16.50,0:08:17.77,Default,,0,0,0,,[trumpet music]
+Dialogue: 0,0:08:17.77,0:08:19.50,Default,,0,0,0,,Hark, His Majesty.
+Dialogue: 0,0:08:25.27,0:08:27.54,Default,,0,0,0,,My dear lords and ladies
+Dialogue: 0,0:08:27.53,0:08:31.00,Default,,0,0,0,,pray thee, tell me the state\Nof thy mighty land
+Dialogue: 0,0:08:31.00,0:08:33.17,Default,,0,0,0,,where there are riches bountiful
+Dialogue: 0,0:08:33.17,0:08:36.34,Default,,0,0,0,,'and our citizenry\Nfeel no sorrow.'
+Dialogue: 0,0:08:36.33,0:08:39.33,Default,,0,0,0,,Speak, you king commands it.
+Dialogue: 0,0:08:39.33,0:08:41.53,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:08:41.53,0:08:45.16,Default,,0,0,0,,Who dareth laugh at me?
+Dialogue: 0,0:08:45.17,0:08:47.67,Default,,0,0,0,,I dareth, doofus.
+Dialogue: 0,0:08:47.67,0:08:48.97,Default,,0,0,0,,And what's with the color?
+Dialogue: 0,0:08:48.97,0:08:50.97,Default,,0,0,0,,'You biting yourself again?\NHa, ha, ha.'
+Dialogue: 0,0:08:50.97,0:08:53.77,Default,,0,0,0,,Nay, the king is the most\Nhandsome creature
+Dialogue: 0,0:08:53.77,0:08:55.10,Default,,0,0,0,,in all of the kingdom.
+Dialogue: 0,0:08:55.10,0:08:57.53,Default,,0,0,0,,Ha, ha, well,\Nyou should've seen him
+Dialogue: 0,0:08:57.53,0:09:00.06,Default,,0,0,0,,when he got flees,\Nand we had to shave his back.
+Dialogue: 0,0:09:00.07,0:09:02.97,Default,,0,0,0,,[laughing]\NHe was a real calendar pin-up.
+Dialogue: 0,0:09:02.97,0:09:04.30,Default,,0,0,0,,slam
+Dialogue: 0,0:09:05.77,0:09:08.77,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:09:14.07,0:09:16.27,Default,,0,0,0,,Hiya, June, me and my study\Nare driving
+Dialogue: 0,0:09:16.27,0:09:18.37,Default,,0,0,0,,to my California beach house.\NHa, ha, ha.
+Dialogue: 0,0:09:18.37,0:09:20.60,Default,,0,0,0,,- Wanna come?\N- Hiya, June.
+Dialogue: 0,0:09:20.60,0:09:23.87,Default,,0,0,0,,- Roger?\N- It's Roger.
+Dialogue: 0,0:09:23.87,0:09:25.57,Default,,0,0,0,,Oh, oh, I get it.
+Dialogue: 0,0:09:25.57,0:09:28.57,Default,,0,0,0,,- This is a nightmare.\N- Of course, it's a nightmare.
+Dialogue: 0,0:09:28.57,0:09:29.80,Default,,0,0,0,,Get me out of here!
+Dialogue: 0,0:09:29.80,0:09:32.43,Default,,0,0,0,,Chill, Ophelia, it will be over\Nin a few hours.
+Dialogue: 0,0:09:32.43,0:09:35.93,Default,,0,0,0,,Guess who's got tickets to\Nthe Figure Skating competition?
+Dialogue: 0,0:09:35.93,0:09:38.33,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:09:46.47,0:09:48.47,Default,,0,0,0,,[water dripping]
+Dialogue: 0,0:09:49.00,0:09:50.80,Default,,0,0,0,,Ray Ray?
+Dialogue: 0,0:09:53.63,0:09:54.70,Default,,0,0,0,,thud
+Dialogue: 0,0:09:54.70,0:09:56.27,Default,,0,0,0,,[growls]
+Dialogue: 0,0:09:57.50,0:10:00.47,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:10:07.33,0:10:09.43,Default,,0,0,0,,thud
+Dialogue: 0,0:10:09.43,0:10:11.03,Default,,0,0,0,,[growling]
+Dialogue: 0,0:10:11.03,0:10:12.60,Default,,0,0,0,,Ah!
+Dialogue: 0,0:10:12.60,0:10:13.67,Default,,0,0,0,,thud
+Dialogue: 0,0:10:13.67,0:10:17.10,Default,,0,0,0,,Excuse me, while I blow off\Nsome steam.
+Dialogue: 0,0:10:18.37,0:10:19.64,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:10:19.63,0:10:21.66,Default,,0,0,0,,crash
+Dialogue: 0,0:10:21.67,0:10:22.87,Default,,0,0,0,,Ray Ray?
+Dialogue: 0,0:10:22.87,0:10:26.27,Default,,0,0,0,,Yes, it is I, the Te Xuan Ze.
+Dialogue: 0,0:10:26.27,0:10:28.90,Default,,0,0,0,,No, I'm the Te Xuan Ze.
+Dialogue: 0,0:10:28.90,0:10:30.67,Default,,0,0,0,,I really don't think so.
+Dialogue: 0,0:10:30.67,0:10:33.34,Default,,0,0,0,,Well, if you're\Nthe Te Xuan Ze, then..
+Dialogue: 0,0:10:33.33,0:10:35.30,Default,,0,0,0,,smash
+Dialogue: 0,0:10:35.30,0:10:38.67,Default,,0,0,0,,- Where do I fit in to--\N- 'Ray Ray, your job rocks.'
+Dialogue: 0,0:10:38.67,0:10:40.87,Default,,0,0,0,,That was so cool.
+Dialogue: 0,0:10:40.87,0:10:42.20,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:10:42.20,0:10:45.30,Default,,0,0,0,,You totally showed that dragon\Nwho is boss.
+Dialogue: 0,0:10:45.30,0:10:47.37,Default,,0,0,0,,You're like, bam\Nand bam, bam
+Dialogue: 0,0:10:47.37,0:10:49.27,Default,,0,0,0,,and then bam, bam, bam.
+Dialogue: 0,0:10:49.27,0:10:51.27,Default,,0,0,0,,Uh, that is so wrong.
+Dialogue: 0,0:10:51.27,0:10:53.47,Default,,0,0,0,,Ray Ray, where are you going?
+Dialogue: 0,0:10:53.47,0:10:56.67,Default,,0,0,0,,Cool, probably to kick\Nsome more dragon butt.
+Dialogue: 0,0:10:56.67,0:10:59.90,Default,,0,0,0,,[chuckling]\NHo, you go get 'em dude, yeah!
+Dialogue: 0,0:10:59.90,0:11:02.23,Default,,0,0,0,,Stop that, have some pride.
+Dialogue: 0,0:11:04.87,0:11:07.87,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:11:10.23,0:11:12.36,Default,,0,0,0,,- Whoa!\N- 'I know.'
+Dialogue: 0,0:11:12.37,0:11:15.27,Default,,0,0,0,,I wanted something more\Nclassical in a Parthenon vein.
+Dialogue: 0,0:11:15.27,0:11:18.20,Default,,0,0,0,,But you can only enslave\Npeople to do so much.
+Dialogue: 0,0:11:18.20,0:11:20.93,Default,,0,0,0,,Still, it gets the job done.
+Dialogue: 0,0:11:20.93,0:11:22.96,Default,,0,0,0,,- What's the job?\N- Oh, the usual.
+Dialogue: 0,0:11:22.97,0:11:24.87,Default,,0,0,0,,Total world domination.
+Dialogue: 0,0:11:24.87,0:11:27.10,Default,,0,0,0,,Cookie? They're rum-raisin.
+Dialogue: 0,0:11:29.17,0:11:31.70,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:11:35.23,0:11:37.16,Default,,0,0,0,,(Sandman)\N'It's Juniper Lee, correct?'
+Dialogue: 0,0:11:37.17,0:11:40.40,Default,,0,0,0,,You had a falling dream\Nthe other night, how original.
+Dialogue: 0,0:11:40.40,0:11:43.50,Default,,0,0,0,,- Who are you?\N- I am the Sandman.
+Dialogue: 0,0:11:43.50,0:11:46.03,Default,,0,0,0,,The vision crafter,\Ngiver of wishes!
+Dialogue: 0,0:11:46.03,0:11:48.56,Default,,0,0,0,,I am lord of the Sleep Realm
+Dialogue: 0,0:11:48.57,0:11:51.90,Default,,0,0,0,,the king of dreams!
+Dialogue: 0,0:11:51.90,0:11:53.53,Default,,0,0,0,,But you can call me Steven.
+Dialogue: 0,0:11:53.53,0:11:56.10,Default,,0,0,0,,- Uh, listen, Steve.\N- Steven.
+Dialogue: 0,0:11:56.10,0:11:57.40,Default,,0,0,0,,Y-yeah, w-whatever.
+Dialogue: 0,0:11:57.40,0:11:59.53,Default,,0,0,0,,Why are you forcing people\Non to building
+Dialogue: 0,0:11:59.53,0:12:00.53,Default,,0,0,0,,you a skyscraper?
+Dialogue: 0,0:12:00.53,0:12:02.20,Default,,0,0,0,,Oh, it's all quite\Nsimple, really.
+Dialogue: 0,0:12:02.20,0:12:03.93,Default,,0,0,0,,I wish to rule the Waking World.
+Dialogue: 0,0:12:03.93,0:12:06.33,Default,,0,0,0,,But it's just so very far away.
+Dialogue: 0,0:12:06.33,0:12:09.00,Default,,0,0,0,,However, with the help of\Nthis little bauble
+Dialogue: 0,0:12:09.00,0:12:10.40,Default,,0,0,0,,I was able to open that portal
+Dialogue: 0,0:12:10.40,0:12:13.20,Default,,0,0,0,,'and enslave all\Nof your friends.'
+Dialogue: 0,0:12:13.20,0:12:15.13,Default,,0,0,0,,Two for one, lucky me.
+Dialogue: 0,0:12:15.13,0:12:17.46,Default,,0,0,0,,Yeah, well,\Nyour luck just ran out.
+Dialogue: 0,0:12:17.47,0:12:18.67,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:12:18.67,0:12:19.84,Default,,0,0,0,,crash
+Dialogue: 0,0:12:19.83,0:12:22.73,Default,,0,0,0,,Huh, foolish girl.\NYou can't harm me.
+Dialogue: 0,0:12:22.73,0:12:24.60,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:25.60,0:12:26.43,Default,,0,0,0,,Why not?
+Dialogue: 0,0:12:26.43,0:12:27.80,Default,,0,0,0,,Well, you insolent little whelp
+Dialogue: 0,0:12:27.80,0:12:31.33,Default,,0,0,0,,you're just a visitor,\Nand visitors can't touch.
+Dialogue: 0,0:12:31.33,0:12:35.06,Default,,0,0,0,,And I'm afraid\Nvisiting hours...are over.
+Dialogue: 0,0:12:35.07,0:12:37.24,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:12:39.80,0:12:40.87,Default,,0,0,0,,[snoring]
+Dialogue: 0,0:12:40.87,0:12:42.80,Default,,0,0,0,,Guys, wakey-wakey.
+Dialogue: 0,0:12:42.80,0:12:44.03,Default,,0,0,0,,You're being enslaved.
+Dialogue: 0,0:12:44.03,0:12:45.33,Default,,0,0,0,,thud
+Dialogue: 0,0:12:45.33,0:12:49.03,Default,,0,0,0,,Dad, dad, get up,\Nit's a beautiful day outside.
+Dialogue: 0,0:12:49.03,0:12:50.83,Default,,0,0,0,,Oh, Dennis, Dennis!
+Dialogue: 0,0:12:50.83,0:12:53.36,Default,,0,0,0,,Look, I'm touching\Nyour video games.
+Dialogue: 0,0:12:53.37,0:12:54.57,Default,,0,0,0,,thud
+Dialogue: 0,0:12:55.53,0:12:58.46,Default,,0,0,0,,[snoring]
+Dialogue: 0,0:12:58.47,0:13:00.47,Default,,0,0,0,,[birds chirping]
+Dialogue: 0,0:13:03.40,0:13:05.57,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:13:05.57,0:13:08.00,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:13:08.00,0:13:09.57,Default,,0,0,0,,boom
+Dialogue: 0,0:13:11.70,0:13:14.70,Default,,0,0,0,,[snoring]
+Dialogue: 0,0:13:29.83,0:13:30.83,Default,,0,0,0,,[droning]
+Dialogue: 0,0:13:30.83,0:13:33.53,Default,,0,0,0,,The whole city is asleep?
+Dialogue: 0,0:13:33.53,0:13:35.33,Default,,0,0,0,,Yeah, it's the Sandman.
+Dialogue: 0,0:13:35.33,0:13:37.06,Default,,0,0,0,,(Ah-Mah)\N'Oh, Steven?'
+Dialogue: 0,0:13:37.07,0:13:39.97,Default,,0,0,0,,You can take him,\Nhe's a big wuss.
+Dialogue: 0,0:13:39.97,0:13:41.84,Default,,0,0,0,,Go ahead, Cardat, you got it.
+Dialogue: 0,0:13:41.83,0:13:43.83,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:13:43.83,0:13:45.73,Default,,0,0,0,,(June)\N'Ah-Mah, I can't take Steven'
+Dialogue: 0,0:13:45.73,0:13:48.26,Default,,0,0,0,,'cause I can't touch him\Nwith the necklace on.
+Dialogue: 0,0:13:48.27,0:13:51.64,Default,,0,0,0,,(Ah-Mah)\N'So you enter the Dream Realm\Nthe right way.'
+Dialogue: 0,0:13:51.63,0:13:53.96,Default,,0,0,0,,Through your dreams.
+Dialogue: 0,0:13:53.97,0:13:57.10,Default,,0,0,0,,- I knew that.\N- But be prepared.
+Dialogue: 0,0:13:57.10,0:13:59.03,Default,,0,0,0,,Okay, who's next?
+Dialogue: 0,0:13:59.03,0:14:00.90,Default,,0,0,0,,[droning]
+Dialogue: 0,0:14:00.90,0:14:04.07,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:14:09.93,0:14:11.06,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:14:11.07,0:14:13.47,Default,,0,0,0,,Now I just got to relax.
+Dialogue: 0,0:14:13.47,0:14:15.47,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:14:18.43,0:14:19.83,Default,,0,0,0,,[groans]
+Dialogue: 0,0:14:20.87,0:14:22.47,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:14:22.47,0:14:25.44,Default,,0,0,0,,[birds chirping]
+Dialogue: 0,0:14:26.90,0:14:28.73,Default,,0,0,0,,[clanking]
+Dialogue: 0,0:14:28.73,0:14:30.03,Default,,0,0,0,,♪ Oh-oh-oh ♪♪
+Dialogue: 0,0:14:30.03,0:14:32.00,Default,,0,0,0,,- Hey, June.\N- Marcus?
+Dialogue: 0,0:14:32.00,0:14:33.50,Default,,0,0,0,,Are you wearing tights?
+Dialogue: 0,0:14:33.50,0:14:35.60,Default,,0,0,0,,There's something I've always\Nwanted to tell you.
+Dialogue: 0,0:14:35.60,0:14:37.97,Default,,0,0,0,,I've got the biggest\Ncrush on you.
+Dialogue: 0,0:14:37.97,0:14:39.84,Default,,0,0,0,,[gasps]\NReally?
+Dialogue: 0,0:14:39.83,0:14:41.53,Default,,0,0,0,,Oh, I've got one on you.
+Dialogue: 0,0:14:41.53,0:14:43.33,Default,,0,0,0,,It's why I'm always\Nsuch an idiot.
+Dialogue: 0,0:14:43.33,0:14:46.03,Default,,0,0,0,,You're not an idiot.\NYou're beautiful.
+Dialogue: 0,0:14:46.03,0:14:49.20,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:14:53.00,0:14:54.83,Default,,0,0,0,,Oh, my little baby.
+Dialogue: 0,0:14:54.83,0:14:56.33,Default,,0,0,0,,[crying]
+Dialogue: 0,0:14:56.33,0:15:00.06,Default,,0,0,0,,Dearly beloved, we are gathered\Nhere in this nauseatin' dream
+Dialogue: 0,0:15:00.07,0:15:03.27,Default,,0,0,0,,to marry two\N11 year-old children.
+Dialogue: 0,0:15:03.27,0:15:05.47,Default,,0,0,0,,Whoa, whoa, whoa. Whoa, whoa.
+Dialogue: 0,0:15:05.47,0:15:08.34,Default,,0,0,0,,Uh, he's right, Marcus,\Nuh, we're eleven.
+Dialogue: 0,0:15:08.33,0:15:10.20,Default,,0,0,0,,I got to go\Nto grad school first.
+Dialogue: 0,0:15:10.20,0:15:12.43,Default,,0,0,0,,Plus I wanna live\Non my own for a while
+Dialogue: 0,0:15:12.43,0:15:14.90,Default,,0,0,0,,but, hah-hah,\Nthis was really sweet.
+Dialogue: 0,0:15:14.90,0:15:16.57,Default,,0,0,0,,♪ Oh-oh-oh ♪♪
+Dialogue: 0,0:15:16.57,0:15:18.60,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:15:18.60,0:15:21.47,Default,,0,0,0,,I do not sleep all day.\NI rule the sleeping.
+Dialogue: 0,0:15:21.47,0:15:24.90,Default,,0,0,0,,- It's a big difference.\N- 'Yo! Dream dork!'
+Dialogue: 0,0:15:24.90,0:15:27.13,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:15:27.13,0:15:28.96,Default,,0,0,0,,Mother, I'll have to\Ncall you back.
+Dialogue: 0,0:15:28.97,0:15:33.40,Default,,0,0,0,,Hm. Excuse me while I slip into\Nsomething more comfortable.
+Dialogue: 0,0:15:33.40,0:15:35.47,Default,,0,0,0,,[yells]
+Dialogue: 0,0:15:36.57,0:15:39.64,Default,,0,0,0,,- Alright, Stevie.\N- It's Steven.
+Dialogue: 0,0:15:39.63,0:15:42.63,Default,,0,0,0,,Steven, you're gonna\Nhand over the crystal
+Dialogue: 0,0:15:42.63,0:15:44.80,Default,,0,0,0,,or do you wanna get hurt?
+Dialogue: 0,0:15:44.80,0:15:46.63,Default,,0,0,0,,Hah, silly child, it is you
+Dialogue: 0,0:15:46.63,0:15:49.93,Default,,0,0,0,,who will know\Nthe suffering of 10,000 screams
+Dialogue: 0,0:15:49.93,0:15:52.50,Default,,0,0,0,,'and you're devoured\Nin your worst of all'
+Dialogue: 0,0:15:52.50,0:15:54.73,Default,,0,0,0,,possible nightmares.
+Dialogue: 0,0:15:54.73,0:15:56.76,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:15:58.27,0:16:00.90,Default,,0,0,0,,Behold, Juniper Lee
+Dialogue: 0,0:16:00.90,0:16:04.10,Default,,0,0,0,,'your worst nightmare!'
+Dialogue: 0,0:16:04.10,0:16:06.67,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:16:06.67,0:16:09.50,Default,,0,0,0,,♪ We welcome you\Nto Munchkin-land ♪
+Dialogue: 0,0:16:09.50,0:16:12.00,Default,,0,0,0,,♪ Munchkin-land\NMunchkin-land ♪♪
+Dialogue: 0,0:16:12.00,0:16:13.37,Default,,0,0,0,,[giggles]
+Dialogue: 0,0:16:13.37,0:16:15.47,Default,,0,0,0,,Uh, I'm a little confused.
+Dialogue: 0,0:16:15.47,0:16:17.94,Default,,0,0,0,,Hm, this is the dream\Nwhere you're in the school play
+Dialogue: 0,0:16:17.93,0:16:19.26,Default,,0,0,0,,and don't know your lines.
+Dialogue: 0,0:16:19.27,0:16:22.10,Default,,0,0,0,,[laughs]\NIsn't it terrifying?
+Dialogue: 0,0:16:22.10,0:16:24.43,Default,,0,0,0,,- Not really.\N- Come on. You're on stage.
+Dialogue: 0,0:16:24.43,0:16:27.66,Default,,0,0,0,,Everybody's watching. You're\Nmaking a fool of yourself.
+Dialogue: 0,0:16:27.67,0:16:30.04,Default,,0,0,0,,Yeah, stupid,\Nexcept I know it's a dream.
+Dialogue: 0,0:16:30.03,0:16:32.36,Default,,0,0,0,,Come on, you've got Ophelia\Nplaying the Tin-man
+Dialogue: 0,0:16:32.37,0:16:34.07,Default,,0,0,0,,'like that would ever happen.'
+Dialogue: 0,0:16:34.07,0:16:35.50,Default,,0,0,0,,Seriously.
+Dialogue: 0,0:16:35.50,0:16:36.70,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:16:36.70,0:16:39.23,Default,,0,0,0,,Alright, little warrior.
+Dialogue: 0,0:16:40.10,0:16:41.83,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:43.40,0:16:44.90,Default,,0,0,0,,He-hey!
+Dialogue: 0,0:16:44.90,0:16:47.03,Default,,0,0,0,,June, you're suppose\Nto cross left.
+Dialogue: 0,0:16:47.03,0:16:48.96,Default,,0,0,0,,♪ Oh-oh-oh ♪♪
+Dialogue: 0,0:16:48.97,0:16:51.57,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:16:51.57,0:16:54.17,Default,,0,0,0,,[screams]
+Dialogue: 0,0:16:55.20,0:16:59.30,Default,,0,0,0,,- Hey, how's it going?\N- Um, okay. I guess.
+Dialogue: 0,0:16:59.30,0:17:01.83,Default,,0,0,0,,- See ya.\N- Take it easy.
+Dialogue: 0,0:17:01.83,0:17:04.83,Default,,0,0,0,,[continues screaming]
+Dialogue: 0,0:17:05.60,0:17:07.77,Default,,0,0,0,,[beeps]
+Dialogue: 0,0:17:07.77,0:17:09.10,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:17:09.10,0:17:11.87,Default,,0,0,0,,Uh, Houston, we have a problem.
+Dialogue: 0,0:17:14.10,0:17:16.00,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:17:16.00,0:17:17.17,Default,,0,0,0,,♪ Oh-oh-oh ♪♪
+Dialogue: 0,0:17:17.17,0:17:19.57,Default,,0,0,0,,Hey, a little help here!
+Dialogue: 0,0:17:19.57,0:17:20.77,Default,,0,0,0,,Hello!
+Dialogue: 0,0:17:20.77,0:17:21.97,Default,,0,0,0,,Can you at least call my wife
+Dialogue: 0,0:17:21.97,0:17:23.94,Default,,0,0,0,,and have her pick\Nup my dry-cleaning?
+Dialogue: 0,0:17:23.93,0:17:26.13,Default,,0,0,0,,Yeah, I left the ticket\Non the fridge.
+Dialogue: 0,0:17:26.13,0:17:27.90,Default,,0,0,0,,Maybe you wanna write this down.
+Dialogue: 0,0:17:27.90,0:17:29.77,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:17:29.77,0:17:31.80,Default,,0,0,0,,[crowd cheering]
+Dialogue: 0,0:17:31.80,0:17:33.93,Default,,0,0,0,,Huh! Mr. Roskins?
+Dialogue: 0,0:17:33.93,0:17:36.70,Default,,0,0,0,,- Hey, June.\N- You like punk?
+Dialogue: 0,0:17:36.70,0:17:39.97,Default,,0,0,0,,Oh, Mr. Peppers and I love punk.
+Dialogue: 0,0:17:39.97,0:17:43.14,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:17:45.83,0:17:48.60,Default,,0,0,0,,(male #1)\N'Mrs. Margery Beckham\Nis way out in the lead'
+Dialogue: 0,0:17:48.60,0:17:50.43,Default,,0,0,0,,'with Cheese Baked Surprise\Nbringin' up the rear.'
+Dialogue: 0,0:17:50.43,0:17:53.33,Default,,0,0,0,,'But wait, it's Big Ugly Monster\Ncoming up on the rail'
+Dialogue: 0,0:17:53.33,0:17:56.66,Default,,0,0,0,,'followed by Small Asian Girl.'
+Dialogue: 0,0:17:56.67,0:17:58.94,Default,,0,0,0,,You can't run forever!
+Dialogue: 0,0:17:58.93,0:18:01.03,Default,,0,0,0,,Hah, I don't need to, my dear.
+Dialogue: 0,0:18:01.03,0:18:03.30,Default,,0,0,0,,I'm coming up on my exit.
+Dialogue: 0,0:18:03.30,0:18:05.20,Default,,0,0,0,,zap
+Dialogue: 0,0:18:08.97,0:18:11.10,Default,,0,0,0,,Hah! My tower.
+Dialogue: 0,0:18:11.10,0:18:13.30,Default,,0,0,0,,It is complete.
+Dialogue: 0,0:18:13.90,0:18:16.57,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:18:16.57,0:18:20.74,Default,,0,0,0,,The Waking World\Nawaits my domination.
+Dialogue: 0,0:18:20.73,0:18:23.40,Default,,0,0,0,,- Uh, Mr. Dream keeper?\N- Yes.
+Dialogue: 0,0:18:23.40,0:18:25.90,Default,,0,0,0,,We actually need about\Nten more minutes here.
+Dialogue: 0,0:18:25.90,0:18:28.50,Default,,0,0,0,,You wanted these fancy stairs.
+Dialogue: 0,0:18:28.50,0:18:30.50,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:18:37.80,0:18:40.80,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:41.37,0:18:43.40,Default,,0,0,0,,zap
+Dialogue: 0,0:18:47.07,0:18:49.67,Default,,0,0,0,,No! It's an antique.
+Dialogue: 0,0:18:55.70,0:18:57.30,Default,,0,0,0,,boom
+Dialogue: 0,0:18:59.27,0:19:02.74,Default,,0,0,0,,(June)\N'Okay, nothing to see here,\Npeople. Move it on.'
+Dialogue: 0,0:19:02.73,0:19:04.73,Default,,0,0,0,,Get back to your dreams.
+Dialogue: 0,0:19:04.73,0:19:08.93,Default,,0,0,0,,Juniper Lee, this is not\Nthe last you'll hear from me.
+Dialogue: 0,0:19:08.93,0:19:12.73,Default,,0,0,0,,I'll open another portal,\Nand escape the world of slumber.
+Dialogue: 0,0:19:12.73,0:19:14.56,Default,,0,0,0,,You think so, huh?
+Dialogue: 0,0:19:17.07,0:19:18.50,Default,,0,0,0,,[screams]
+Dialogue: 0,0:19:19.70,0:19:21.83,Default,,0,0,0,,- Hey.\N- Hello.
+Dialogue: 0,0:19:23.03,0:19:25.83,Default,,0,0,0,,You got any socks?\NI could really use some socks.
+Dialogue: 0,0:19:26.70,0:19:28.43,Default,,0,0,0,,♪ Oh-oh-oh ♪♪
+Dialogue: 0,0:19:28.43,0:19:31.76,Default,,0,0,0,,- Hup. Hup. Hup.\N- Hup. Hup. Hup.
+Dialogue: 0,0:19:31.77,0:19:33.40,Default,,0,0,0,,- Ow!\N- Ow!
+Dialogue: 0,0:19:33.40,0:19:36.33,Default,,0,0,0,,Dude, everybody's really\Nstinkin' up the joint.
+Dialogue: 0,0:19:36.33,0:19:39.43,Default,,0,0,0,,[yawns]\NHey, relax, we'll be fine.
+Dialogue: 0,0:19:39.43,0:19:41.56,Default,,0,0,0,,I'm so sorry\Nwe're keeping you up.
+Dialogue: 0,0:19:41.57,0:19:44.67,Default,,0,0,0,,Yeah, I'm sorry, I saved\Nyour butt from enslavement.
+Dialogue: 0,0:19:44.67,0:19:46.24,Default,,0,0,0,,- What?\N- Nothing.
+Dialogue: 0,0:19:46.23,0:19:48.36,Default,,0,0,0,,[sighs]\NLook, both of you,\Njust chill, okay?
+Dialogue: 0,0:19:48.37,0:19:49.97,Default,,0,0,0,,If we stink, fine, we'll stink.
+Dialogue: 0,0:19:49.97,0:19:52.47,Default,,0,0,0,,But we're gonna stink\N{\i1}loud.{\i0}
+Dialogue: 0,0:19:54.03,0:19:55.76,Default,,0,0,0,,'Hm, but I think we'll be cool.'
+Dialogue: 0,0:19:55.77,0:19:58.24,Default,,0,0,0,,[chuckles]\NYou just gotta\Nknow your audience.
+Dialogue: 0,0:19:59.73,0:20:02.06,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:20:02.07,0:20:06.00,Default,,0,0,0,,♪ I sing the body electric ♪
+Dialogue: 0,0:20:06.00,0:20:10.03,Default,,0,0,0,,♪ I celebrate the me\Nyet to come ♪
+Dialogue: 0,0:20:10.03,0:20:13.86,Default,,0,0,0,,♪ I toast to my own reunion ♪
+Dialogue: 0,0:20:13.87,0:20:17.87,Default,,0,0,0,,♪ When I become one\Nwith the sun ♪
+Dialogue: 0,0:20:17.87,0:20:19.74,Default,,0,0,0,,♪ And I'll look back on Venus ♪
+Dialogue: 0,0:20:19.73,0:20:21.40,Default,,0,0,0,,♪ I'll look back on Mars ♪
+Dialogue: 0,0:20:21.40,0:20:24.70,Default,,0,0,0,,♪ I'll burn with the fire\Nof ten million stars ♪
+Dialogue: 0,0:20:24.70,0:20:31.23,Default,,0,0,0,,♪ And in time and in time\Nwe will all be stars ♪
+Dialogue: 0,0:20:32.10,0:20:35.57,Default,,0,0,0,,♪ I sing the body electric ♪
+Dialogue: 0,0:20:35.57,0:20:39.44,Default,,0,0,0,,♪ I join and\Nthe glow's reversed ♪
+Dialogue: 0,0:20:39.43,0:20:42.93,Default,,0,0,0,,♪ I'm making my own tomorrow ♪
+Dialogue: 0,0:20:42.93,0:20:46.43,Default,,0,0,0,,♪ When I shall\Nembody the Earth ♪
+Dialogue: 0,0:20:46.43,0:20:48.56,Default,,0,0,0,,♪ And I'll serenade Venus ♪
+Dialogue: 0,0:20:48.57,0:20:50.24,Default,,0,0,0,,♪ I'll serenade Mars ♪
+Dialogue: 0,0:20:50.23,0:20:53.83,Default,,0,0,0,,♪ I'll burn with the fire\Nof ten million stars ♪
+Dialogue: 0,0:20:53.83,0:21:00.36,Default,,0,0,0,,♪ And in time and in time\Nwe will all be stars ♪
+Dialogue: 0,0:21:01.33,0:21:03.30,Default,,0,0,0,,♪ And I'll look back on Venus ♪
+Dialogue: 0,0:21:03.30,0:21:04.87,Default,,0,0,0,,♪ I'll look back on Mars ♪
+Dialogue: 0,0:21:04.87,0:21:08.60,Default,,0,0,0,,♪ I'll burn with the fire\Nof ten million stars ♪
+Dialogue: 0,0:21:08.60,0:21:14.57,Default,,0,0,0,,♪ And in time and in time\Nwe will all be stars ♪♪
+Dialogue: 0,0:21:14.57,0:21:17.54,Default,,0,0,0,,[crowd cheering]
+Dialogue: 0,0:21:23.40,0:21:26.07,Default,,0,0,0,,(June)\N'Thank you, Orchid Bay!\NGoodnight!'
+Dialogue: 0,0:21:27.07,0:21:30.94,Default,,0,0,0,,Okay, but I'm warning you,\Nit's not pretty.
+Dialogue: 0,0:21:30.93,0:21:33.93,Default,,0,0,0,,Alas, poor friend,\NI knew you well.
+Dialogue: 0,0:21:33.93,0:21:36.03,Default,,0,0,0,,You are a disc of infinite jest
+Dialogue: 0,0:21:36.03,0:21:38.46,Default,,0,0,0,,a most excellent fancy, hark.
+Dialogue: 0,0:21:38.47,0:21:40.84,Default,,0,0,0,,Here marks the spot\Nwhere I caught thee.
+Dialogue: 0,0:21:40.83,0:21:43.33,Default,,0,0,0,,Is that the frisbee\Nwe lost in the park?
+Dialogue: 0,0:21:43.33,0:21:45.00,Default,,0,0,0,,Oh, I guess he really misses it.
+Dialogue: 0,0:21:45.00,0:21:47.83,Default,,0,0,0,,My lord, we found\Nthy squeaky toy yester night.
+Dialogue: 0,0:21:47.83,0:21:51.30,Default,,0,0,0,,Yes, perhaps you could put down\Nthe frisbee now.
+Dialogue: 0,0:21:53.17,0:21:54.77,Default,,0,0,0,,{\i1}(Sandman){\i0}\N{\i1}Steven.{\i0}
+Dialogue: 0,0:21:55.97,0:21:59.07,Default,,0,0,0,,[instrumental music]
